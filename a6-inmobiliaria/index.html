@@ -40,44 +40,67 @@
     <!--MAIN-->
     <main>
       <!--FORMULARIO-->
-      <div>
-        <form action="datos.php" method="get">
-          <div class="form-group">
-            <label for="tipo" class="form-label">Tipo</label>
-            <select name="tipo" id="venta">
-              <option value="venta" selected>Venta</option>
-              <option value="alquiler">Alquiler</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="min-precio" class="form-label">Precio mínimo</label>
-            <input type="text" name="min-precio" placeholder="Precio mín" />
-            <label for="max-precio" class="form-label">Precio máximo</label>
-            <input type="text" name="max-precio" placeholder="Precio máx" />
-          </div>
-          <div class="form-group">
-            <label for="habitaciones" class="form-label">Habitaciones</label>
-            <select name="habitaciones" id="habitaciones">
-              <option value="" selected>Habitaciones</option>
-              <option value="1">1</option>
-              <option value="2">2</option>
-              <option value="3">3</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="ciudad" class="form-label">Ciudad</label>
-            <input type="text" name="ciudad" placeholder="Ciudad" />
-            <label for="metrosCuadrados" class="form-label"
-              >Metros cuadrados</label
-            >
-            <input type="text" name="metrosCuadrados" placeholder="m&sup2;" />
-          </div>
-          <div class="form-group">
-            <button type="submit" class="btn-success">Buscar</button>
-            <button type="reset" class="btn-reset">Limpiar</button>
-          </div>
-        </form>
-      </div>
+
+      <form action="datos.php" method="get" class="form">
+        <div class="form-group">
+          <label for="tipo" class="form-label">Tipo</label>
+          <select name="tipo" id="tipo" class="form-control">
+            <option value="venta" selected>Venta</option>
+            <option value="alquiler">Alquiler</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="min-precio" class="form-label">Precio mínimo</label>
+          <input
+            type="text"
+            id="min-precio"
+            name="min-precio"
+            placeholder="Precio mín"
+            class="form-control"
+          />
+          <label for="max-precio" class="form-label">Precio máximo</label>
+          <input
+            type="text"
+            id="max-precio"
+            name="max-precio"
+            placeholder="Precio máx"
+            class="form-control"
+          />
+        </div>
+        <div class="form-group">
+          <label for="habitaciones" class="form-label">Habitaciones</label>
+          <select name="habitaciones" id="habitaciones" class="form-control">
+            <option value="">Habitaciones</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="ciudad" class="form-label">Ciudad</label>
+          <input
+            type="text"
+            id="ciudad"
+            name="ciudad"
+            placeholder="Ciudad"
+            class="form-control"
+          />
+          <label for="metrosCuadrados" class="form-label"
+            >Metros cuadrados</label
+          >
+          <input
+            type="text"
+            id="metrosCuadrados"
+            name="metrosCuadrados"
+            placeholder="m&sup2;"
+            class="form-control"
+          />
+        </div>
+        <div class="form-group">
+          <button type="submit" class="btn-success">Buscar</button>
+          <button type="reset" class="btn-reset">Limpiar</button>
+        </div>
+      </form>
 
       <!--TABLA-->
       <table class="table">
