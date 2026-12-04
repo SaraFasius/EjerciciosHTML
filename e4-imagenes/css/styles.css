@@ -1,0 +1,31 @@
+.menu {
+  background-color: rgb(0, 0, 255); /*Notación amigable*/
+  background-color: hsl(240, 100%, 50%); /*HSL*/
+  background-color: #0000ff; /*Valor en hexadecimal*/
+  background-color: #00f; /*Valor hexadecimal abreviado*/
+  background-color: rgba(0, 0, 255, 0.5); /*Notación amigable*/
+  background-color: #0000ff80; /*rgba en hexadecimal*/
+}
+/*Hace que las imágenes se adapten al tamaño del contenedor*/
+.img-fluid {
+  max-width: 100%; /*Se utiliza en diseño responsive con las imágenes de contenido*/
+}
+
+/*Clase para colocar imágenes a la izquierda*/
+.img-left{
+  float: left;/*La imagen flota a la izquierda del texto*/
+  margin-right: 16px;
+  margin-bottom: 16px;
+}
+/*Clase para colocar imágenes a la derecha*/
+.img-rigth{
+  float: right;
+  margin-left: 16px;
+  margin-bottom: 16px;
+  
+}
+/*Texto justificado que esta a la altura de la imagen webp*/
+.texto-webp{
+  text-align: justify;
+}
+

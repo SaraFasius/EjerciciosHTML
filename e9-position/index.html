@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicionamiento con CSS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecera-fija">
+        <p>Esta es una  cabecera cualquiera de una web.</p>
+    </header>
+    <nav class="menu"><p>Aquí va una lista de enlaces de navegación</p></nav>
+    <h1>Posicionamiento con CSS</h1>
+
+    <h2>Posicionamiento por defecto</h2>
+    <p>Por defecto cualquier elemento tiene un position <i>static</i>. Simplemente ocupa el espacio que le corresponde dentro de su caja.</p>
+
+    <div class="defecto"></div>
+    <h2>Position relative</h2>
+    <p>Podemos cambiar la posición de un elemento dándole valores positivos o negativos arriba, abajo, izquierda o derecha.</p>
+    <div class="defecto relative"></div>
+    <p>Aunque yo desplace un elemento con position: relative se sigue conservando el espacio que ocuparía antes de de desplazarlo. Los desplazaremos con left: right: top: bottom:</p>
+
+    <h2>Position fixed</h2>
+    <p>Nos permite fijar la posición de elementos HTML tomando como marco de referencia la ventana visible del navegador.</p>
+    <div class="cookies">
+        Aviso de cookies
+    </div>
+
+    <h2>Position absolute</h2>
+    <p>Posicionamos elementos HTML dentro de otros elementos, marcando como marco de referencia un elemento superior. Si no definimos ese elemento superior toma el &lt;body&gt;.</p>
+
+    <div class="defecto absolute"></div>
+
+    <p>Vamos a tener dentro de un marco de referencia varios elementos.</p>
+
+    <div class="viaje">
+        <div>
+            <img class="img-fluid" src="https://dummyimage.com/250x250/000/fff" alt="">
+            <span class="precio">1200 euros</span>
+            <span class="titulo">Viaje a Canarias</span>
+        </div>
+    </div>
+
+</body>
+</html>

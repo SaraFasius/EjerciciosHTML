@@ -1,0 +1,20 @@
+/*HEADER*/
+.main-header {
+  background-color: #013366;
+  text-align: center;
+}
+.main-menu ul{
+    padding-left: 0;
+}
+.main-menu ul li {
+  display: inline;
+}
+.main-menu ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bolder;
+}
+.logo {
+  padding-top: 10px;
+}

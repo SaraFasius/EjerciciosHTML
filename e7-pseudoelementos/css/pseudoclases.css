@@ -1,0 +1,32 @@
+
+ /*Le quito el subrayado a los enlaces*/
+      a {
+        text-decoration: none;
+      }
+      /*Pseudoclase para poner a lo link ya visitados el color naranja*/
+      a:visited {
+        color: #ffa500;
+      }
+      /*Añadimos subrayado cuando paso el raton sobre un enlace (o sobre cualquier otro elemento)*/
+      a:hover {
+        text-decoration: underline;
+        color: #ccc;
+      }
+      /*Cuando hace click en el enlace se aplican estos estilos*/
+      a:active {
+        text-decoration: underline;
+        color: #ff0000;
+      }
+      /*Cuando un elemento de formulario tenga el foco le cambio el fondo*/
+      input:focus{
+        background-color: #008000;
+      }
+      /*Los input desactivados tendran este estilo*/
+      input:disabled{
+        background-color: black;
+        color:white;
+      }
+      /*cuando un campo es válido cambie su aparencia*/
+      input:valid{
+        background-color: goldenrod;
+      }

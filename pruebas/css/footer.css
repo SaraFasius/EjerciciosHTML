@@ -1,0 +1,32 @@
+/*FOOTER*/
+.main-footer{
+  background-color: #013366;
+  text-align: center;
+  color: white;
+  padding-top: 1rem;
+  padding-bottom: 1rem;    
+}
+
+.footer-menu ul{
+    padding-left: 0;
+}
+
+.footer-menu ul li {
+  display: inline;
+  border-left: 1px solid white;
+}
+.footer-menu ul li:first-child{
+  border-left: unset;
+}
+
+.footer-menu ul li a {
+  color: #5787b6;
+  text-decoration: none;
+  margin: 0 1rem;
+}
+
+.main-footer p{
+  color: #ffffff;
+  margin: 0 1rem;
+  padding-bottom: 20px;
+}

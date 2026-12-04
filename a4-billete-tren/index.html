@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Formulario para comprar un billete de tren</title>
+    <link rel="stylesheet" href="css/style.css" >
+  </head>
+  <body>
+    <h1>Compra de billete de tren</h1>
+    <!--FORMULARIO-->
+    <form action="index.html" method="post" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <div class="form-group">
+          <label for="name" class="form-label">Nombre</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            class="form-control"
+            maxlength="32"
+            placeholder="Ej: Sara o Diego"
+            title="Introduzca solo letras"
+            required
+          >
+        </div>
+        <div class="form-group">
+          <label for="surname" class="form-label">Apellidos</label>
+          <input
+            type="text"
+            name="surname"
+            id="surname"
+            class="form-control"
+            maxlength="128"
+            placeholder="Ej: Fasius Lacasa"
+            title="Introduzca solo letras"
+            required
+          >
+        </div>
+        <div class="form-group">
+          <label for="mail" class="form-label">Correo Electrónico</label>
+          <input
+            type="text"
+            name="mail"
+            id="mail"
+            class="form-control"
+            maxlength="128"
+            placeholder="Ej: ejemplo@gmail.com"
+            required
+          >
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Billete</legend>
+        <div class="form-group">
+          <label for="date" class="form-label">Fecha de salida</label>
+          <input
+            type="date"
+            name="date"
+            id="date"
+            value="2026-11-20"
+            min="2026-11-20"
+            max="2026-12-31"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="time_travel" class="form-label,form-tamaño-desplegables">Hora</label>
+          <select name="time_travel" id="time_travel" class="form-control" required>
+            <option value="" >--Selecciona la hora--</option>
+            <!--Opcion deshabilitada-->
+            <option value="1700" disabled>A las 17:00</option>
+            <!--Opcion predeterminada-->
+            <option value="2100" selected >A las 21:00</option>
+            <option value="2300">A las 23:30</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="category" class="form-label">Categoría: </label>
+          <select name="category" id="category" class="form-control" required>
+            <option value="">-- Seleccione categoría --</option>
+            <option value="premium">Premium</option>
+            <option value="primera">Primera</option>
+            <option value="turista">Turista</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="city_start" class="form-label">Destino: </label>
+          <select name="city_start" id="city_start" class="form-control" required>
+            <option value="">--Salida--</option>
+            <option value="zaragoza">Zaragoza</option>
+            <option value="huesca">Huesca</option>
+            <option value="teruel">Teruel</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="city_end" class="form-label">Origen: </label>
+          <select name="city_end" id="city_end" class="form-control" required>
+            <option value="">-- Llegada --</option>
+            <option value="zaragoza">Zaragoza</option>
+            <option value="huesca">Huesca</option>
+            <option value="teruel">Teruel</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pago con tarjeta</legend>
+        <label class="form-label">Tipo de tarjeta</label>
+        <div class="form-checkbox">
+          <input type="radio" name="card_type" id="mastercard" value="MC">
+          <label for="mastercard" class="form-label">Visa</label>
+        </div>
+        <div class="form-checkbox">
+          <input type="radio" name="card_type" id="visa" value="VISA">
+          <label for="visa" class="form-label">Mastercard</label>
+        </div>
+        <br >
+
+        <label  class="form-label">Número de tarjeta</label>
+        <label for="card_number_1" class="d-none">Numero de tarjeta de crédito</label>
+        <input
+          type="text"
+          name="card_number_1"
+          id="card_number_1"
+          minlength="4"
+          maxlength="4"
+          class="form-input-tarjeta"
+          required
+        >
+        <label for="card_number_2" class="d-none">Numero de tarjeta de crédito</label>
+        <input
+          type="text"
+          name="card_number_2"
+          id="card_number_2"
+          minlength="4"
+          maxlength="4"
+          class="form-input-tarjeta"
+          required
+        >
+        <label for="card_number_3" class="d-none">Numero de tarjeta de crédito</label>
+        <input
+          type="text"
+          name="card_number_3"
+          id="card_number_3"
+          minlength="4"
+          maxlength="4"
+          class="form-input-tarjeta"
+          required
+        >
+        <label for="card_number_4" class="d-none">Numero de tarjeta de crédito</label>
+        <input
+          type="text"
+          name="card_number_4"
+          id="card_number_4"
+          minlength="4"
+          maxlength="4"
+          class="form-input-tarjeta"
+          required
+        >
+        <br >
+        <label for="fechaCaducidad" class="form-label">Fecha caducidad</label>
+        <input type="date" id="fechaCaducidad"  required>
+        <br >
+        <label for="cvv" class="form-label">CVV</label>
+        <input type="text" id="cvv" maxlength="3" minlength="3" required >
+      </fieldset>
+      <fieldset>
+        <legend>¿Tiene tarjeta RENFE?</legend>
+        <input type="radio" name="renfe_card" id="renfe_card_true" value="yes" >
+        <label for="renfe_card_true" class="form-label">Si</label>
+        <input type="radio" name="renfe_card" id="renfe_card_false" value="no" >
+        <label for="renfe_card_false" class="form-label">No</label>
+      </fieldset>
+      <fieldset>
+        <legend>Tipo de cliente</legend>
+        <input type="radio" name="cliente" id="jubilado"  value="jubilado">
+        <label for="jubilado" class="form-label">Jubilado</label>
+        <input type="radio" name="cliente" id="desempleado" value="desempleado" >
+        <label for="desempleado" class="form-label">Desempleado</label>
+        <input type="radio" name="cliente" id="estudiante" value="estudiante">
+        <label for="estudiante" class="form-label">Estudiante</label>
+        <input type="radio" name="cliente" id="ninguno" value="ninguno" >
+        <label for="ninguno" class="form-label">Ninguno de los anteriores</label>
+      </fieldset>
+      <fieldset>
+        <label class="form-label" for="dni">Envia una imagen o PDF de se DNI</label>
+        <input class="form-control" type="file" name="dni" id="dni" required >
+      </fieldset>
+      <fieldset>
+        <legend>Observaciones</legend>
+          <div class="form-group">
+            <label class="form-label, d-none" for="comments" >Observaciones</label>
+            <textarea class="form-control-textarea" name="comments" id="comments" rows="8" required minlength="8" placeholder="Escriba aqui sus dudas"></textarea>
+        </div>
+      </fieldset>
+    
+      <p>
+        <input type="checkbox" name="politica" id="politica" required >
+        <label for="politica" class="form-label"
+          >Estoy de acuerdo con la política legar que puede consultar 
+          <a href="privacidad.html" target="_blank"
+            >aquí</a
+          ></label
+        >
+      </p>
+
+      <!--BOTONES FORMULARIO-->
+      <div class="form-group">
+        <button type="reset" class="btn-warning">LIMPIAR</button>
+        <button type="submit" class="btn-success">ENVIAR</button>
+      </div>
+    </form>
+  </body>
+</html>

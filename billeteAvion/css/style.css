@@ -1,0 +1,23 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+h1{
+   color: steelblue;
+   text-align: center;
+}
+
+legend{
+    color: steelblue;
+    font-weight: bold;
+}
+
+.form-label{
+    font-weight: bold;
+}
+
+.form-control{
+    display: flex;
+    
+}

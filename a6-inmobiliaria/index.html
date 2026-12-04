@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inmobiliaria Horizonte</title>
+    <!--INCLUIR EL CSS-->
+    <link rel="stylesheet" href="css/style.css" />
+    <!--INCLUIR FAVICONS-->
+  </head>
+  <body>
+    <!--HEADER-->
+    <header class="main-header">
+      <!--LOGO-->
+      <div class="logo">
+        <a href="/a6-inmobiliaria/"
+          ><img src="img/logo.jpg" alt="Logo" class="logo-img"
+        /></a>
+        <h1>Inmobiliaria Horizonte</h1>
+      </div>
+
+      <!--NAVEGACIÓN CON LISTA-->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#">Perfil</a></li>
+          <li><a href="#">Configuración</a></li>
+          <li><a href="#">Cerrar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!--NAVEGACION CON STICKY-->
+    <nav class="nav-sticky">
+      <ul>
+        <li><a href="inmuebles.html" class="active">Inmuebles</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="pagos.html">Pagos</a></li>
+        <li><a href="alquileres.html">Alquileres</a></li>
+      </ul>
+    </nav>
+    <!--MAIN-->
+    <main>
+      <!--FORMULARIO-->
+      <div>
+        <form action="datos.php" method="get">
+          <div class="form-group">
+            <label for="tipo" class="form-label">Tipo</label>
+            <select name="tipo" id="venta">
+              <option value="venta" selected>Venta</option>
+              <option value="alquiler">Alquiler</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="min-precio" class="form-label">Precio mínimo</label>
+            <input type="text" name="min-precio" placeholder="Precio mín" />
+            <label for="max-precio" class="form-label">Precio máximo</label>
+            <input type="text" name="max-precio" placeholder="Precio máx" />
+          </div>
+          <div class="form-group">
+            <label for="habitaciones" class="form-label">Habitaciones</label>
+            <select name="habitaciones" id="habitaciones">
+              <option value="" selected>Habitaciones</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ciudad" class="form-label">Ciudad</label>
+            <input type="text" name="ciudad" placeholder="Ciudad" />
+            <label for="metrosCuadrados" class="form-label"
+              >Metros cuadrados</label
+            >
+            <input type="text" name="metrosCuadrados" placeholder="m&sup2;" />
+          </div>
+          <div class="form-group">
+            <button type="submit" class="btn-success">Buscar</button>
+            <button type="reset" class="btn-reset">Limpiar</button>
+          </div>
+        </form>
+      </div>
+
+      <!--TABLA-->
+      <table class="table">
+        <tr>
+          <th>Foto</th>
+          <th>Título</th>
+          <th>Ubicación</th>
+          <th>Hab.</th>
+          <th>Baños</th>
+          <th>m&sup2;</th>
+        </tr>
+        <tr>
+          <td class="img-container">
+            <img
+              src="img/atico.jpg"
+              alt="Piso reformado en Valencia"
+              class="img-fluid"
+            />
+            <span class="price">285.000 &euro;</span>
+          </td>
+          <td>Ático luminoso centro</td>
+          <td>Madrid</td>
+          <td>3</td>
+          <td>2</td>
+          <td>95</td>
+        </tr>
+        <tr>
+          <td class="img-container">
+            <img
+              src="img/chalet.jpg"
+              alt="Piso reformado en Valencia"
+              class="img-fluid"
+            />
+            <span class="price">420.000 &euro;</span>
+          </td>
+          <td>Chalet con jardín</td>
+          <td>Barcelona</td>
+          <td>4</td>
+          <td>3</td>
+          <td>180</td>
+        </tr>
+        <tr>
+          <td class="img-container">
+            <img
+              src="img/piso.jpg"
+              alt="Piso reformado en Valencia"
+              class="img-fluid"
+            />
+            <span class="price">195.000 &euro;</span>
+          </td>
+          <td>Piso reformado</td>
+          <td>Valencia</td>
+          <td>2</td>
+          <td>1</td>
+          <td>70</td>
+        </tr>
+        <tr>
+          <td class="img-container">
+            <img
+              src="img/villa.jpg"
+              alt="Piso reformado en Valencia"
+              class="img-fluid"
+            />
+            <span class="price">650.000 &euro;</span>
+          </td>
+          <td>Villa moderna</td>
+          <td>Málaga</td>
+          <td>5</td>
+          <td>4</td>
+          <td>250</td>
+        </tr>
+      </table>
+    </main>
+    <!--FOOTER-->
+    <footer class="main-footer">
+      <p>&copy; 2026 Inmobiliaria Horizonte</p>
+      <nav class="menu-footer">
+        <ul>
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>

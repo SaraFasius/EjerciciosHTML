@@ -1,0 +1,10 @@
+.main-header{
+    max-width: 670px;
+    width: 100%;
+    margin: 0rem auto;
+}
+
+.main-section li a{
+    text-decoration: none; /*Quito el subrayado del ancla*/
+    color: black;
+}

@@ -1,0 +1,48 @@
+/*Seleccionamos la primera letra de un parrafo en concreto a traves de una clases*/
+.example::first-letter{
+    font-size: 4rem;
+    line-height: 1rem; /*altura de linea*/
+    color: #ff0000;
+}
+/*Cambiamos la tipografia de la primera linea de esa clase*/
+.example::first-line{
+    font-family: sans-serif;
+}
+/*Incluimos contenido después de una etiqueta o elemento*/
+.example::after{
+    content: " "; /*Es necesario incluir un contenido aunque sea vacio*/
+    background-color: red;
+    height: .5rem;
+    width: .5rem;
+    display: inline-block;
+    margin-left: 1rem;
+}
+
+table{
+    width: 50%;
+     border-collapse: collapse;
+}
+
+td{
+    border: 1px solid black;
+}
+
+/*Aplica este estilo a las filas pares de la tabla*/
+table tr:nth-child(even){
+    background-color: lightcoral;
+}
+
+/*Aplica este estilo a las filas impares de la tabla*/
+table tr:nth-child(odd){
+    background-color: #ccc;
+}
+
+/*Marco uno de cada 4*/
+table tr:nth-child(4n){
+    border-bottom:3px solid #ff0000;
+}
+/*Marco el ultimo elemento final*/
+table tr:last-child{
+    background-color: black;
+    color: white;
+}

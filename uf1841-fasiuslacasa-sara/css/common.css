@@ -1,0 +1,19 @@
+/*ESTILOS GENERALES*/
+body {
+  background-color: #ccc; /*Aplicamos un color de fondo para toda la web*/
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif; /*Aplicamos tipografia para toda la web*/
+}
+
+.img-fluid {
+  max-width: 100%; /*Ocupa el 100% del ancho del contenedor donde esta la imagen*/
+  margin: 0 auto; /*Se lo aplicamos para que deje el mismo margen por ambos lados*/
+}
+
+/*Estilos basicos para los dos nav que hay en la pagina*/
+nav {
+  border: 1px solid #000000; /*Le ponemos un borde negro*/
+  padding: 1rem;
+  border: 1px solid #000000; /*Mostramos un borde alrededor de todo el indice*/
+  padding: 1rem;
+}

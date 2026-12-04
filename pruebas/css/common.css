@@ -1,0 +1,40 @@
+body{
+    background-color: #ccc;
+    margin: 0;
+}
+
+
+.img-fluid{
+  max-width: 100%;
+  margin:0 auto;
+  border: 1px solid grey;
+}
+
+.main-section{
+  max-width: 600px;
+  background-color: #ffffff;
+  border: 1px solid #a8a6a6;
+  margin: 1rem auto;
+  padding: 2rem 2rem;
+
+}
+/*TABLA*/
+.tabla{
+    border-collapse: collapse;
+    width: 100%;
+}
+.tabla th,
+.tabla td{
+    border:1px solid black;
+}
+  
+.fondo-titulo{
+        background-color: red;
+        border-left: .5rem solid blue;
+}
+figcaption{
+    text-align: center;
+    font-style: italic;
+    font-size: 1.2rem;
+    
+}

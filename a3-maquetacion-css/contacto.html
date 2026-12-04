@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+        h1, h2 { color: #111; }
+        form { display: flex; flex-direction: column; gap: 12px; max-width: 400px; margin-top: 20px; }
+        label { display: flex; flex-direction: column; gap: 4px; font-weight: bold; }
+        input, textarea { padding: 8px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; }
+        button { padding: 10px; background: #007BFF; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>Contacto</h1>
+    <p>Si tienes alguna duda, sugerencia o quieres ponerte en contacto con nosotros, puedes utilizar los siguientes medios o rellenar el formulario:</p>
+
+    <ul>
+        <li><strong>Correo electrónico:</strong> [tu-correo@email.com]</li>
+        <li><strong>Teléfono:</strong> [Tu número de teléfono, opcional]</li>
+        <li><strong>Horario de atención:</strong> [Lunes a Viernes, de 9:00 a 18:00 h]</li>
+    </ul>
+
+    <h2>Formulario de contacto</h2>
+    <form action="#" method="POST">
+        <label>
+            Nombre:
+            <input type="text" name="nombre" required>
+        </label>
+        <label>
+            Correo electrónico:
+            <input type="email" name="email" required>
+        </label>
+        <label>
+            Mensaje:
+            <textarea name="mensaje" rows="4" required></textarea>
+        </label>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

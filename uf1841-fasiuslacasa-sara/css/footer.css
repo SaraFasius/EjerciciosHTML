@@ -1,0 +1,9 @@
+/*FOOTER*/
+.linea {
+  border-top: 1px solid black; /*Borde superior negro para crear una linea de separacion*/
+  margin-top: 1rem;
+}
+div p a {
+  text-decoration: none; /*Quitamos los estilos predefinidos del a href*/
+}
+

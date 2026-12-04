@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba 1</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="main-section">
+      <!--HEADER-->
+      <header id="init">
+        <p>
+          <img class="img-fluid" src="img/binary.jpg" alt="Código binario">
+        </p>
+      </header>
+      <!--MAIN Seccion principal donde va haber mas secciones-->
+      <main>
+        <h1>Programación: historia, paradigmas y buenas prácticas</h1>
+        <nav class="indice">
+          <h2>Índice</h2>
+          <ol>
+            <li><a href="#introduccion">Introducción</a></li>
+            <li><a href="#paradigmas">Paradigmas principales</a></li>
+            <li><a href="#historia">Breve historia</a></li>
+            <li><a href="#practicas">Buenas prácticas</a></li>
+            <li><a href="#tabla">Tabla de lenguajes</a></li>
+            <li><a href="#cita">Cita</a></li>
+            <li><a href="#recursos">Recursos externos</a></li>
+          </ol>
+        </nav>
+        <!--Seccion Introduccion-->
+        <section id="introduccion">
+          <h2>Introducción</h2>
+          <p>
+            La <strong>programación</strong> es el arte y técnica de indicarle a
+            un ordenador qué pasos debe seguir para resolver un problema. A lo
+            largo de la historia han surgido diversos lenguajes y paradigmas,
+            cada uno con fortalezas específicas.
+          </p>
+          <div class="imagenCodigo">
+                <figure>
+                <img
+                    src="img/programming.jpg"
+                    alt="Imagen de códigos"
+                    class="img-fluid"
+                >
+                <figcaption>
+                    Figura 1. Representación conceptual del código y la abstracción
+                </figcaption>
+                </figure>
+          </div>
+        </section>
+        <!--Seccion Paradigmas principales-->
+        <section id="paradigmas">
+          <h2>Paradigmas principales</h2>
+          <p>
+            Los <strong>paradigmas de programación</strong>son enfoques o
+            estilos para estructurar soluciones.
+          </p>
+          <ul>
+            <li>
+              <strong>Imperativo: </strong>describe paso a paso cómo cambia el
+              estado del programa.
+            </li>
+            <li>
+              <strong>Declarativo: </strong>indica qué se quiere lograr, no
+              cómo.
+              <ul>
+                <li>
+                  <i>Funcional:</i> evita estados mutables; se basa en funciones
+                  puras.
+                </li>
+                <li><i>Lógico:</i> formula problemas como hechos y reglas.</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+        <!--Seccion Breve historia-->
+        <section id="historia">
+          <h2>Breve historia</h2>
+          <p>
+            En 1843, Ada Lovelace describió el primer algoritmo destinado a ser
+            procesado por una máquina. Décadas más tarde, surgen lenguajes como
+            <strong>Fortran</strong> (1957) para cálculo científico,
+            <strong>COBOL</strong> (1959) para negocios y
+            <strong>C</strong> (1972) para sistemas. Con la expansión de la Web,
+            <strong>Javascript</strong>
+            (1995) permitió interactividad en el navegador, y hoy convive con
+            <strong>Python</strong>, Java y muchos otros.
+          </p>
+        </section>
+        <!--Seccion buenas practicas-->
+        <section id="practicas">
+          <h2>Buenas prácticas</h2>
+          <!--Lista ordenada-->
+          <h3>Pasos para resolver un problema</h3>
+          <ol>
+            <li>Definir con precisión el objetivo.</li>
+            <li>Analizar entradas y salidas esperadas.</li>
+            <li>Diseñar un algoritmo o estrategia.</li>
+            <li>Implementar en un lenguaje apropiado.</li>
+            <li>Probar con casos normales y extremos.</li>
+            <li>Documentar y refactorizar si es necesario.</li>
+          </ol>
+          <!--Lista desordenada con una lista anidada desordenada-->
+          <h3>Buenas prácticas generales</h3>
+          <ul>
+            <li>Nombrar variables y funciones de forma significativa.</li>
+            <li>Escribir pruebas automáticas.</li>
+            <li>Versionar el código con un sistema como Git.</li>
+            <li>
+              Revisar el rendimiento sin comprometer la claridad.
+              <ul>
+                <li>Evitar optimizaciones prematuras.</li>
+                <li>Medir antes de cambiar.</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+        <!--Seccion Tablas-->
+        <section id="tabla">
+          <!--Tabla Compleja-->
+          <h2>Tabla de lenguajes</h2>
+          <table class="tabla">
+            <caption>
+              Lenguajes, año, paradigma y tipado
+            </caption>
+            <thead>
+              <tr>
+                <th rowspan="2">Nombre</th>
+                <th rowspan="2">Año</th>
+                <th colspan="2">Características</th>
+              </tr>
+              <tr>
+                <th>Paradigma principal</th>
+                <th>Tipado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="name">Fortran</td>
+                <td>1957</td>
+                <td>Imperativo</td>
+                <td>Estático</td>
+              </tr>
+              <tr>
+                <td class="name">C</td>
+                <td>1972</td>
+                <td colspan="2">Imperativo/Estructurado (tipado estático)</td>
+              </tr>
+              <tr>
+                <td class="name">Python</td>
+                <td>1991</td>
+                <td rowspan="2">Multiparadigma</td>
+                <td>Dinámico</td>
+              </tr>
+              <tr>
+                <td class="name">JavaScript</td>
+                <td>1995</td>
+                <td>Dinámico</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <!--Seccion Cita-->
+        <section id="cita">
+          <!--Cita-->
+          <h2>Cita</h2>
+          <blockquote class="cita">
+            <cite>
+              “La simplicidad es la sofisticación definitiva.” <br><br>
+              Leonardo da
+              Vinci
+            </cite>
+          </blockquote>
+        </section>
+      </main>
+      <footer>
+        <!-- Seccion Recursos externos-->
+        <nav id="recursos" class="recursos">
+          <h2>Recursos externos</h2>
+          <ul>
+            <li>
+              <a href="https://www.fortran.com/" target="_blank"
+                >Página sobre Fortran</a
+              >
+            </li>
+            <li>
+              <a href="https://www.cobol.com/" target="_blank"
+                >Página sobre COBOL</a
+              >
+            </li>
+            <li>
+              <a href="https://www.cobol.com/" target="_blank"
+                >Página sobre COBOL</a
+              >
+            </li>
+            <li>
+              <a href="https://www.python.com/" target="_blank"
+                >Página sobre Python</a
+              >
+            </li>
+            <li>
+              <a href="https://www.javascript.com/" target="_blank"
+                >Página sobre JavaScript</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="linea">
+          <p>
+            &copy;2025 Curso de Desarrollo de Aplicaciones Web ·
+            <a href="#init">Volver arriba</a>
+          </p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

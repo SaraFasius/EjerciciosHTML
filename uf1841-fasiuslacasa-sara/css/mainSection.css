@@ -1,0 +1,33 @@
+/*SECCION MAIN*/
+.main-section {
+  max-width: 1024px; 
+  background-color: #ffffff; /*Color de fondo del contenedor principal*/
+  border: 1px solid #000000; /*Borde del contenedor principal*/
+  margin: 1rem auto;
+  padding: 0.5rem 0.5rem;
+}
+
+.main-section li a {
+  text-decoration: none; /*Quito el subrayado del ancla*/
+  color: #000000; /*Le establecemos que se muestren de color negro en vez del estilo predefinido*/
+}
+
+/*IMAGEN DE CODIGO*/
+.imagenCodigo {
+  border: 1px solid #000000;
+  max-width: 50%;
+  margin: auto; /*Lo utilizamos para centrar la imagen sobre el contenedor principal*/
+}
+
+/*CITA*/
+blockquote{
+  margin:0;
+  border-left: .2rem solid #0000ff; /*Establecemos un color al borde izquierdo con un grosor determinado*/
+  background-color: #82f0f0; /*Establecemos el fondo*/
+  margin-bottom: 1rem;
+  padding: 2rem;
+}
+
+figure {
+  margin: 0.2rem;
+}

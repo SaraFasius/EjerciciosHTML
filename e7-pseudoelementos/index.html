@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Pseudoelementos</title>
+  </head>
+
+  <body>
+    <h1>Pseudoelementos</h1>
+    <p>Eventos asociados a enlaces</p>
+    <ul>
+      <li><a href="https://www.google.com/" target="_blank">Google</a></li>
+      <li>
+        <a href="https://www.microsoft.com/es-es" target="_blank">Microsoft</a>
+      </li>
+      <li><a href="https://www.apple.com" target="_blank">Apple</a></li>
+      <li><a href="https://claude.com/es" target="_blank">Claude</a></li>
+    </ul>
+
+    <p>Eventos asociados a formularios</p>
+    <!--FORMULARIO-->
+    <form action="index.html" method="post">
+      <div class="form-group">
+        <div class="form-label">
+          <label for="name">Nombre</label>
+        </div>
+        <div class="form-control">
+          <input type="text" name="name" id="name" minlength="3" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="form-label">
+          <label for="surname">Apellidos</label>
+        </div>
+        <div class="form-control">
+          <input
+            type="text"
+            name="surname"
+            id="surname"
+            value="Desactivado"
+            disabled
+          />
+        </div>
+      </div>
+    </form>
+
+    <h2>Pseudoelementos</h2>
+    <p>Se puede aplicar practicamente a todos los elementos</p>
+    <p class="example">
+      Seleccionamos la primera letra de un texto. Lorem, ipsum dolor sit amet
+      consectetur adipisicing elit. Iste, rem ab optio tenetur repellendus eum
+      quae temporibus amet omnis doloremque expedita vel maiores velit tempore
+      deserunt enim porro ea ipsam.
+    </p>
+
+    <h2>Pseudoclases de tablas y listas son los mas habituales</h2>
+    <table>
+      <tr>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>4</td>
+      </tr>
+      <tr>
+        <td>5</td>
+      </tr>
+      <tr>
+        <td>6</td>
+      </tr>
+      <tr>
+        <td>7</td>
+      </tr>
+      <tr>
+        <td>8</td>
+      </tr>
+      <tr>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>10</td>
+      </tr>
+    </table>
+  </body>
+</html>

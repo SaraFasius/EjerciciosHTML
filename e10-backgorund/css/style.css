@@ -1,0 +1,44 @@
+.bg-1 {
+    background: #0f0 url("/e10-backgorund/img/heart.png");/* Este es el modo básico de incluir una imagen en el fondo */
+    height: 800px;
+}
+
+.bg-2 {
+    background: #0f0 url("/e10-backgorund/img/heart.png") no-repeat right 50%; /* No permitimos que se repita la imagen y la alienamos a la derecha y al centro en el eje Y */
+    height: 800px;
+}
+
+.bg-3 {
+    background: #0f0 url("/e10-backgorund/img/heart.png") repeat-x; /* Solo dejamos que se repita en el eje X */
+    height: 800px;
+}
+
+.bg-4 {
+    background: #0f0 url("/e10-backgorund/img/bg.jpg");
+    height: 800px; 
+}
+.bg-5 {
+    background: #0f0 url("/e10-backgorund/img/parallax-2.jpg") center center;  /* centramos la imagen */
+    height: 800px; 
+}
+
+.bg-6 {
+    background: #0f0 url("/e10-backgorund/img/parallax-2.jpg") center center no-repeat;
+    height: 800px;
+    background-size: contain;/* Obligamos a que la imagen se vea completa dentro de la caja */
+}
+
+.bg-7 {
+    background: #0f0 url("/e10-backgorund/img/parallax-2.jpg") center center no-repeat;
+    height: 800px;
+    background-size: cover;/* Obligamos a que la imagen ocupe toda la caja, aunque se corte la imagen */
+}
+
+.bg-8 {
+    background: #0f0 url("/e10-backgorund/img/parallax-2.jpg") center center no-repeat;
+    height: 800px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+

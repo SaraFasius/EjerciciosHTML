@@ -1,0 +1,59 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #ccc;
+}
+.img-fluid{
+  max-width: 100%;
+}
+.table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.table th {
+  background-color: #013366;
+  color: white;
+  text-align: left;
+}
+.table th,
+.table td {
+  border: 1px solid black;
+  padding: .5rem;
+}
+
+/*MAIN*/
+
+h1,h3 {
+  text-align: center;
+  color: #013366;  
+}
+
+/*SECCIONES MAIN-SECTION*/
+
+.main-section{
+  max-width: 800px;
+  background-color: #ffffff;
+  border: 1px solid #a8a6a6;
+  margin: 1rem auto;
+  padding: 2rem 2rem;
+
+}
+.main-section h2 {
+  color: #013366;
+  border-bottom: 3px solid red;
+}
+
+.text-center{
+    text-align: center;
+}
+.italic{
+  font-style: italic;
+}
+
+
+
+
+
+

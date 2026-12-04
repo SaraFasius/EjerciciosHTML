@@ -1,0 +1,66 @@
+body{ /*Es un selector de etiqueta*/
+    /*Cambiamos el tipo de letra y se aplica a todos los elementos dependientes por herencia*/
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: beige;
+}
+
+
+h1,h2,h3{ /*Lista de etiquetas a las cuales afecta*/
+    /*Habitual porque cambiamos solo los estilos en las excepciones*/
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center; /*Texto centrado*/
+    text-decoration:double underline;
+}
+
+h1{
+    background-color: orange;
+    color: white;
+    padding: 16px;
+    border: 5px solid blue;
+    width: 50%; /*Cambia el ancho del elemento*/
+    height:120px;
+    margin: 24px auto;
+    font-family: Arial, Helvetica, sans-serif;/*Cambiamos la tipografia*/
+    font-size: 48px;/*Cambiamos el tamaño de letra*/
+    font-weight: 100; /*Cambiamos el grosor de la tipografia*/
+    font-style: italic;
+    line-height: 60px;/*Cambia la altura de línea*/
+    text-transform: capitalize;
+    letter-spacing: -5px;
+}
+
+ .first{
+    margin-top: 64px;
+    margin-bottom: 64px;
+    padding-left: 50px;
+    border-left: 5px solid red;
+
+ }
+
+b{
+    background-color: cyan;
+}
+/*Selectores compuestos por clase y etiqueta*/
+ul.unstyled, 
+ul.unstyled ul {
+    list-style:none;/*Podemos cambiar la apariencia de la decoración de una lista o incluso quitarla*/
+}
+
+/* Selectores con hijos directos con el >*/
+ul>li>ul>li{
+    background-color: orange;
+}
+
+ul ul li {
+    background-color: green;
+}
+ /*Selector de elementos adyacentes*/
+p + p{
+    background-color: aqua;
+}
+
+/*Selector de elementos hermanos o parientes del mismo nivel (NO ES FRECUENTE)*/
+h2 ~ p {
+    color: red;
+}
+

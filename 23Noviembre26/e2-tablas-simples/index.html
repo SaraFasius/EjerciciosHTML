@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tablas simples</title>
+    <style>
+      /*Primer ejemplo de CSS*/
+      table {
+        width: 75%; /*Primero definimos un ancho para toda la tabla (que luego sobreescribiremos*/
+      }
+      table,
+      th,
+      td {
+        /*Aplicamos estilos a varias etiquetas a la vez*/
+        border: 1px solid black;
+      }
+      table {
+        /*Sobreescribimos el ancho de la tabla*/
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Tablas simples</h1>
+
+    <table>
+      <!--Es el contenedor de todos los datos de la tabla-->
+      <caption>
+        <!--Siempre va dentro del <table> -->
+        Películas de Cristopher Nolan
+      </caption>
+      <!--Definición de estilos en línea (no usar)-->
+      <tr style="background-color: black; color: white">
+        <!--Fila de datos-->
+        <th>Título</th>
+        <!--Cabecera de datos-->
+        <th>Fecha de estreno</th>
+        <th>Calificación</th>
+      </tr>
+      <tr>
+        <td>El caballero oscuro</td>
+        <td>2008</td>
+        <td>&star;&star;&star;&star;&star;</td>
+      </tr>
+      <tr>
+        <td>Tenet</td>
+        <td>2020</td>
+        <td>&star;&star;</td>
+      </tr>
+      <tr>
+        <td>Interstellar</td>
+        <td>2014</td>
+        <td>&star;&star;&star;&star;&star;</td>
+      </tr>
+    </table>
+
+    <p>Vamos ampliar el ejemplo</p>
+
+    <table>
+      <caption>
+        Películas de Cristopher Nolan
+      </caption>
+      <thead>
+        <!--Datos de cabecera de la tabla-->
+        <tr>
+          <!--Fila de datos-->
+          <th>Título</th>
+
+          <th>Fecha de estreno</th>
+          <th>Calificación</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!--Cuerpo de datos de la tabla-->
+        <tr>
+          <td>El caballero oscuro</td>
+          <td>2008</td>
+          <td>&star;&star;&star;&star;&star;</td>
+        </tr>
+        <tr>
+          <td>Tenet</td>
+          <td>2020</td>
+          <td>&star;&star;</td>
+        </tr>
+        <tr>
+          <td>Interstellar</td>
+          <td>2014</td>
+          <td>&star;&star;&star;&star;&star;</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <!--Pie de tabla-->
+        <tr>
+          <!--Fila de datos-->
+          <th>Título</th>
+
+          <th>Fecha de estreno</th>
+          <th>Calificación</th>
+        </tr>
+      </tfoot>
+    </table>
+    <p>
+      Ampliación de información sobre tablas:
+      <a href="https://www.w3schools.com/html/html_tables.asp" target="_blank">https://www.w3schools.com/html/html_tables.asp</a>
+    </p>
+  </body>
+</html>

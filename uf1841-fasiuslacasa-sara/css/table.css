@@ -1,0 +1,21 @@
+/*TABLA*/
+table {
+  border-collapse: collapse; /*Para que se muestren las celdas juntas*/
+  width: 100%;
+  text-align: center; /*Para centrar el texto de toda la tabla*/
+}
+caption{
+    font-weight: bold;
+}
+table tr th{
+    background-color: #b3eefd; /*Aplicamos un color determinado*/
+}
+table th,
+table td {
+  border: 1px solid #000000; /*Aplicamos bordes a la tabla*/
+  padding: 0.5rem;
+}
+.name{
+    background-color: #b3eefd; /*Aplicamos color a los nombres de los tipos de lenguaje de programacion que existen*/
+    font-weight: bold;
+}

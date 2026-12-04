@@ -1,0 +1,70 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    background-color: #ffffff;
+}
+h1{
+    text-align: center;
+}
+.form-label,
+.form-control {
+  display: inline; /*Un elemento inline se convierte en un elemento en bloque*/
+  width:auto;
+  margin-top: .5rem;
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-control {
+  border-radius: 0.25rem;
+  border: 1px solid black;
+  padding: 0.25rem;
+}
+.form-control:focus {
+  border-color: #2563eb; /*Cambiamos el color del borde*/
+  background-color: #ffffff; /*Cambiamos el color del fondo*/
+  outline: none; /*Quitamos el contorno*/
+}
+.btn {
+  border-radius: 0.25rem;
+  border: 1px solid black;
+  text-transform: uppercase;
+  padding: 0.25rem 1rem;
+}
+.form-checkbox {
+  display: inline-block;/*Un elemento en bloque se convierte en un elemento inline*/
+}
+
+.btn-warning {
+  background-color: #ffa500;
+  color: #ffffff;
+}
+.btn-success {
+  background-color: #008000;
+  color: #ffffff;
+}
+fieldset{
+    margin-bottom: 1rem;
+}
+/*Quito el margin inferior dentro del fieldset*/
+fieldset .form-group{
+    margin-bottom: 0;
+}
+.form-input-tarjeta{
+    width: 5%;
+}
+fieldset{
+    width: 85%;
+    background-color: #ffe4c4;
+    border-radius: .5rem;
+    margin: auto;
+}
+
+p{
+   text-align: center;
+}
+legend{
+  font-weight: bold;
+}
+
+ 

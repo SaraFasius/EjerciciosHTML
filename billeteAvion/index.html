@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compra de billete de avión</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <h1>Compra de billete de avión</h1>
+    <form action="index.html" method="post">
+      <section class="main-section">
+        <!--DATOS PERSONALES-->
+        <fieldset>
+          <legend>Datos del pasajero</legend>
+          <label for="name" class="form-label">Nombre</label>
+          <input type="text" id="name" placeholder="Ej.Ana" class="form-control"/>
+          <label for="surname" class="form-label">Apellidos</label>
+          <input type="text" id="surname" placeholder="Ej.García López" class="form-control" />
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" id="email" placeholder="ana@ejemplo.com"  class="form-control"/>
+          <label for="number" class="form-label" >Correo electrónico</label>
+          <input
+            type="tel"
+            id="number"
+            placeholder="600 123 456"
+            minlength="9"
+            maxlength="9"
+            class="form-control"
+          />
+          <label for="documento" class="form-label">DNI / Pasaporte</label>
+          <input
+            type="text"
+            id="documento"
+            placeholder="12345678A"
+            minlength="9"
+            maxlength="9"
+            
+          />
+        </fieldset>
+        <!--DETALLES DEL VUELO-->
+        <fieldset>
+          <legend>Detalles del vuelo</legend>
+          <label for="city-start"  class="form-label">Ciudad de origen</label>
+          <select name="city-start" id="city-start" class="form-control">
+            <option value="">--Seleccione origen--</option>
+            <option value="madrid">Madrid</option>
+            <option value="barcelona">Barcelona</option>
+            <option value="valencia">Valencia</option>
+          </select>
+          <label for="city-end"  class="form-label">Ciudad de destino</label>
+          <select name="city-end" id="city-end" class="form-control">
+            <option value="">--Seleccione destino--</option>
+            <option value="roma">Roma</option>
+            <option value="londres">Londres</option>
+            <option value="ny">New York</option>
+          </select>
+          <label for="day-start"  class="form-label">Fecha de ida</label>
+          <input type="date" name="day-start" id="day-start" class="form-control" />
+          <label for="day-end"  class="form-label">Fecha de vuelta (opcional)</label>
+          <input type="date" name="day-end" id="day-end" class="form-control" />
+          <label for="hour-prefer"  class="form-label">Hora de salida preferidad</label>
+          <select name="hour-prefer" id="hour-prefer" class="form-control">
+            <option value="afternoon" selected>Tarde (12:00 -18:00)</option>
+            <option value="morning">Mañana (8:00 -11:00)</option>
+            <option value="night">Noche (19:00 -23:00)</option>
+          </select>
+          <label for="clase" class="form-label">Clase</label>
+          <select name="class" id="class" class="form-control">
+            <option value="turist" selected>Turista /Economy</option>
+            <option value="premium">Premium</option>
+          </select>
+          <label for="adult" class="form-label">Adultos</label>
+          <input type="number" name="adult" value="1" id="adult" class="form-control"/>
+          <label for="children"  class="form-label">Niños (2-11 años)</label>
+          <input type="number" name="children" value="0" id="children" class="form-control"/>
+          <label for="baby"  class="form-label">Bebés (&lt;2 años)</label>
+          <input type="number" name="baby" value="0" id="baby" class="form-control"/>
+
+          <label  class="form-label">Preferencia de asiento</label>
+          <input type="radio" name="asiento" id="ventanilla" />
+          <label for="ventanilla" >Ventanilla</label>
+
+          <input type="radio" name="asiento" id="pasillo" />
+          <label for="pasillo">Pasillo</label>
+
+          <input type="radio" name="asiento" id="indiferente" checked/>
+          <label for="indiferente">Indiferente</label>
+        </fieldset>
+        <!--SERVICIOS ADICIONALES-->
+        <fieldset>
+          <legend>Servicios adicionales</legend>
+          <label>Equipaje extra</label>
+          <input type="checkbox" name="equipajeExtra" id="equipajeExtra" />
+          <label for="equipajeExtra">Maleta de 10kg (+25€)</label>
+          <label for="equipajeExtra">Maleta de 23kg (+40)</label>
+
+          <label>Otros Servicios</label>
+
+          <input type="checkbox" name="comida" id="comida" />
+          <label for="comida">Comida especial</label>
+
+          <input type="checkbox" name="seguro" id="seguro" />
+          <label for="seguro">Seguro de viaje</label>
+
+          <input type="checkbox" name="embarque" id="embarque" />
+          <label for="embarque">Embarque prioritario</label>
+
+          <label>¿Tiene tarjeta de fidelización de la aerolínea?</label>
+          <input type="radio" name="opcion" id="yes" />
+          <label for="yes">Si</label>
+          <input type="radio" name="opcion" id="no" checked />
+          <label for="no">No</label>
+        </fieldset>
+        <!--DATOS DE PAGO-->
+        <fieldset>
+          <legend>Datos de pago</legend>
+          <label>Método de pago</label>
+          <input type="radio" name="pago" id="tarjeta" />
+          <label for="tarjeta">Tarjeta de crédito/débito</label>
+          <input type="radio" name="pago" id="paypal" />
+          <label for="paypal">Paypal</label>
+          <label for="tipoTarjeta">Tipo de tarjeta</label>
+          <select name="tipoTarjeta" id="tipoTarjeta">
+            <option value="visa" selected>VISA</option>
+            <option value="MC">Mastercard</option>
+            <option value="AE">American Express</option>
+          </select>
+          <label for="numTarjeta">Número de tarjeta</label>
+          <input
+            type="text"
+            name="numTarjeta"
+            id="numTarjeta"
+            placeholder="XXXX XXXX XXXX XXXX"
+            minlength="12"
+            maxlength="12"
+          />
+          <label for="fechaCaducidad">Fecha de caducidad</label>
+          <input type="month" name="fechaCaducidad" id="fechaCaducidad" />
+          <label for="cvv">CVV</label>
+          <input
+            type="text"
+            name="cvv"
+            id="cvv"
+            minlength="3"
+            maxlength="3"
+          />
+          <label for="titular">Nombre del titular</label>
+          <input type="text" placeholder="Como aparece en la tarjeta" id="titular"/>
+        </fieldset>
+        <!--DOCUMENTACION Y OBSERVACIONES-->
+        <fieldset>
+          <legend>Documentación y observaciones</legend>
+          <label for="archivo">Sube una imagen o PDF de tu DNI/Pasaporte</label>
+          <input type="file" name="archivo" id="archivo" />
+          <label for="observaciones">Observaciones</label>
+          <textarea
+            name="observaciones"
+            id="observaciones"
+            placeholder="Ej: necesito asistencia especial, alergias alimentarias ..."
+            rows="8"
+          >
+Observaciones o peticiones especiales</textarea
+          >
+        </fieldset>
+      </section>
+    </form>
+    <!--SECCION CONDICIONES Y BOTONES-->
+    <section class="main-footer">
+      <input type="checkbox" name="privacidad" id="privacidad" />
+      <label for="privacidad"
+        >He leído y acepto la
+        <a href="privacidad.html">política de privacidad </a>y las condiciones
+        de compra.
+      </label>
+      <input type="checkbox" name="ofertas" id="ofertas" />
+      <label for="ofertas">Quiero recibir ofertas y novedades por email</label>
+      <input type="submit" value="Comprar billetes" />
+      <input type="reset" value="Limpiar formulario" />
+    </section>
+  </body>
+</html>

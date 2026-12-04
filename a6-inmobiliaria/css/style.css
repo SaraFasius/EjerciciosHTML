@@ -1,0 +1,161 @@
+/*COMUNES*/
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 1200px;
+}
+
+a{
+    text-decoration: none;
+}
+.img-fluid{
+    max-width: 100%;
+}
+main{
+    margin:  2.5rem;
+}
+
+/*HEADER*/
+.main-header{
+    background:#0c2840 url('/a6-inmobiliaria/img/patron-cabecera.jpg');/*Le damos color de fondo y le ponemos una imagen*/
+    padding: .5rem;
+    position: relative; /*Para marcarlo como elemento de referencia*/
+}
+
+.logo-img{
+    width: 2rem;
+    display: inline-block;
+    border-radius: .25rem;
+}
+
+h1{
+    display: inline-block;
+    color: #ffffff;
+}
+
+ /* NAVEGACIÓN PRINCIPAL (DEL HEADER)*/
+ .main-nav{
+    position: absolute;
+    right: .5rem;
+    top: .1rem;
+    
+ }
+.main-nav ul li{
+    display: inline-block;
+    margin: 0 .5rem;   
+}
+.main-nav ul li a {
+    text-decoration: none;   
+    color: #ffffff;    
+}
+.main-nav ul li a:hover{
+    text-decoration: underline;
+}
+
+/*NAVEGACION STICKY*/
+.nav-sticky{
+    background:#E8EEF5;
+    padding: 1.5rem;
+    position: sticky;
+    top: 0;
+}
+
+.nav-sticky ul{
+    margin: 0; 
+    padding-left: 0;
+    margin-left: .8rem;
+}
+
+.nav-sticky ul li {
+    display: inline-block; /*Los ponemos en linea*/
+   
+}
+
+.nav-sticky ul li a{
+    margin: 0 .5rem;
+    color: #0c2840;
+    padding: .5rem;
+}
+
+.nav-sticky ul li a.active,
+.nav-sticky ul li a:hover {
+    background: #0c2840;
+    color: #ffffff;
+    border-radius: .25rem;
+
+}
+
+
+/*FORMULARIO*/
+.form-group{
+    display: inline-block;
+}
+.form-label{
+    display: none;
+}
+
+/*TABLA*/
+.img-container{
+    max-width: 100px;
+    position: relative;
+}
+
+.table tr td img{
+    border-radius: .5rem;
+}
+.price{
+    position: absolute;
+    background-color: rgba(15, 15, 15, 0.7);
+    border-radius: 0.25rem;
+    color: #ffffff;
+    right: .5rem;
+    top: 10rem;
+}
+
+.table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table tr th{
+    background:#0c2840 ;
+    color: #ffffff;
+    text-align: left;
+}
+.table tr td{
+    text-align: center;
+}
+
+
+
+
+
+/*FOOTER*/
+
+.main-footer{
+    background: #0c2840;
+    color: #ffffff;
+    padding: .5rem;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.menu-footer{
+    position: absolute;
+    right: 1rem ;
+    top: .5rem;  
+}
+
+
+.menu-footer li{
+    display: inline-block;  
+}
+.menu-footer li a{
+    color: #a0c4ff;
+    margin: 0 1rem;
+}
+.menu-footer ul li a:hover{
+    text-decoration: underline;
+}
