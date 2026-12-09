@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fontawesome</title>
+    <!--Cargamos FontAwesome por CDN (Directamente desde internet)-->
+    <!--<link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />-->
+    <!--Cargo desde mi propio desarrollo la libreria-->
+    <link
+      rel="stylesheet"
+      href="/e12-fontawesome/node_modules/@fortawesome/fontawesome-free/css/all.min.css"
+    />
+
+    <style>
+      .truck {
+        color: white;
+        background: blue;
+        border-radius: 0.125rem;
+        padding: 0.25rem;
+      }
+
+      .cart {
+        color: white;
+        background: orange;
+        padding: 0.125rem;
+        border-radius: 0.25rem;
+      }
+      li {
+        margin-bottom: 1rem;
+      }
+      .rrss li {
+        display: inline-block;
+      }
+      .facebook {
+        color: #1877f2;
+      }
+      .instagram {
+        background: linear-gradient(#3f729b, #26445d);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .tiktok {
+        color: #fe2c55;
+      }
+
+      .shadow {
+        text-shadow: -0.075rem -0.075rem 0.075rem rgba(127, 127, 127, 0.75);
+      }
+
+      a {
+        text-decoration: none;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <i class="fa-solid fa-house"></i>
+
+    <i class="fa-regular fa-face-smile"></i>
+    <i
+      class="fa-solid fa-circle-user fa-beat"
+      style="color: rgb(99, 230, 190)"
+    ></i>
+
+    <p>Para entradas de menú</p>
+    <ul>
+      <li><i class="fa-solid fa-truck truck"></i> Proveedores</li>
+      <li><i class="fa-solid fa-cart-shopping cart"></i> Pedidos pendientes</li>
+    </ul>
+
+    <p>Redes sociales</p>
+    <ul class="rrss">
+      <li>
+        <a href="https://facebook.com" target="_blank">
+          <i class="fa-brands fa-facebook facebook"></i>Facebook
+        </a>
+      </li>
+      <li><i class="fa-brands fa-instagram-square instagram"></i> Instagram</li>
+      <li><i class="fa-brands fa-tiktok tiktok shadow"></i> Tik Tok</li>
+      <li><i class="fa-brands fa-snapchat-square"></i> Snapchat</li>
+    </ul>
+  </body>
+</html>
