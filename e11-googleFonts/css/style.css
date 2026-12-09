@@ -1,0 +1,223 @@
+/*COMUNES*/
+body{
+    margin:0;
+    font-family: "Roboto", serif;
+    min-height: 1200px;
+    background-color: #ccc;
+    padding-bottom: 4rem;
+}
+
+a{
+    text-decoration: none;
+}
+.img-fluid{
+    max-width: 100%;
+}
+main{
+    margin:  2.5rem;    
+}
+
+/*HEADER*/
+.main-header{
+    background:#0c2840 url('/a6-inmobiliaria/img/patron-cabecera.jpg');/*Le damos color de fondo y le ponemos una imagen*/
+    padding: .5rem;
+    position: relative; /*Para marcarlo como elemento de referencia*/
+}
+
+.logo-img{
+    width: 2rem;
+    display: inline-block;
+    border-radius: .25rem;
+}
+
+h1{
+    display: inline-block;
+    color: #ffffff;
+    font-family: "Fleur De Leah",serif;
+}
+
+ /* NAVEGACIÓN PRINCIPAL (DEL HEADER)*/
+ .main-nav{
+    position: absolute;
+    right: .5rem;
+    top: .1rem;
+ }
+.main-nav ul li{
+    display: inline-block;
+    margin: 0 .5rem;   
+}
+.main-nav ul li a {
+    text-decoration: none;   
+    color: #ffffff;    
+}
+.main-nav ul li a:hover{
+    text-decoration: underline;
+}
+
+/*NAVEGACION STICKY*/
+.nav-sticky{
+    background:#E8EEF5;
+    padding: 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 .125rem .5rem #00000077; /*Generamos la sombra del sticky*/
+}
+
+.nav-sticky ul{
+    margin: 0; 
+    padding-left: 0;
+    margin-left: .8rem;
+}
+
+.nav-sticky ul li {
+    display: inline-block; /*Los ponemos en linea*/
+   
+}
+
+.nav-sticky ul li a{
+    margin: 0 .5rem;
+    color: #0c2840;
+    padding: .5rem;
+}
+
+.nav-sticky ul li a.active,
+.nav-sticky ul li a:hover {
+    background: #0c2840;
+    color: #ffffff;
+    border-radius: .25rem;
+
+}
+
+
+/*FORMULARIO*/
+
+.form{
+    background-color: #ffffff;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: .5rem;
+    box-shadow: 0 .125rem .5rem #00000077;
+    
+}
+
+.form-group{
+    display: inline-block;
+}
+
+.form-label{
+    display: none;
+}
+
+.form-control{
+    padding: .5rem .5rem;
+    border-radius: .25rem;
+    max-width: 10rem;
+    border: 1px solid #666;
+    font-family: "Asap Condensed",serif ;
+}
+
+.btn-submit{
+    background-color: #0c2840;
+    color: #ffffff;
+    padding: .5rem .5rem;
+    border-radius: .25rem;
+    font-weight: bold;
+    border: 1px solid #666;
+}
+
+.btn-reset{
+    background-color: rgb(197, 194, 194);
+    padding: .5rem .5rem;
+    border-radius: .25rem;
+    font-weight: bold;
+    border: 1px solid #666;
+    color: #ffffff;
+}
+
+
+/*TABLA*/
+.img-container{
+    max-width: 100px;
+    position: relative;
+    padding: 1rem 0;
+}
+
+.table tr td img{
+    border-radius: .5rem;
+}
+.table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th:first-child{
+    border-top-left-radius: .25rem;
+}
+.table th:last-child{
+    border-top-right-radius: .25rem;
+}
+.table th{
+    background:#0c2840 ;
+    color: #ffffff;
+    padding: .5rem;
+}
+.table td{
+    text-align: center;
+}
+.table tr:nth-child(even){
+    background-color: #aec5d9;
+}
+.table tr:nth-child(odd){
+    background-color: #fff;
+}
+
+.price{
+    position: absolute;
+     right: 1rem;
+    bottom: 2rem;
+    background-color: #0f0f0fb3;
+    border-radius: .25rem;
+    color: #ffffff;
+    font-weight: bold;
+    padding: .25rem;
+}
+
+
+
+
+
+
+
+
+
+
+/*FOOTER*/
+
+.main-footer{
+    background: #0c2840;
+    color: #ffffff;
+    padding: .5rem;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.menu-footer{
+    position: absolute;
+    right: 1rem ;
+    top: .5rem;  
+}
+
+
+.menu-footer li{
+    display: inline-block;  
+}
+.menu-footer li a{
+    color: #a0c4ff;
+    margin: 0 1rem;
+}
+.menu-footer ul li a:hover{
+    text-decoration: underline;
+}

@@ -112,21 +112,26 @@ h1{
 .form-control{
     padding: .5rem .5rem;
     border-radius: .25rem;
-    max-width: 170px;
+    max-width: 10rem;
+    border: 1px solid #666;
 }
 
-.btn-success{
+.btn-submit{
     background-color: #0c2840;
     color: #ffffff;
     padding: .5rem .5rem;
     border-radius: .25rem;
     font-weight: bold;
+    border: 1px solid #666;
 }
 
 .btn-reset{
+    background-color: rgb(197, 194, 194);
     padding: .5rem .5rem;
     border-radius: .25rem;
     font-weight: bold;
+    border: 1px solid #666;
+    color: #ffffff;
 }
 
 
