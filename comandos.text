@@ -1,0 +1,3 @@
+PARA CARGAR LOS FONTAWESOME 
+
+npm i --save @fortawesome/fontawesome-free
