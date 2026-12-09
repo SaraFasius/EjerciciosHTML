@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Queries</title>
+    <style>
+      /*Mobile first (xs)*/
+      .cuadrado {
+        width: 100px;
+        height: 100px;
+        background-color: green;
+      }
+      /*Tablet (sm)*/
+      @media screen and (min-width: 768px) {
+        .cuadrado {
+          background-color: yellow;
+        }
+      }
+      /*PC pequeño (md)*/
+      @media screen and (min-width: 960px) and (orientation: landscape) {
+        .cuadrado {
+          background-color: red;
+          width: 250px;
+          height: 250px;
+        }
+      }
+      /*PC grande (lg)*/
+      @media screen and (min-width: 1366px) {
+        .cuadrado {
+          background-color: orange;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Media Queries</h1>
+    <p>
+      Las medias queries son propiedades CSS que se aplican en caso de cumplirse
+      una o varias condiciones
+    </p>
+    <code>
+      .cuadrado{ background-color:green; } @media screen and (min-width: 960px){
+      .cuadrado{ background-color:red; } }
+    </code>
+    <div class="cuadrado"></div>
+  </body>
+</html>
