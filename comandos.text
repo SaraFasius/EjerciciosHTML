@@ -7,4 +7,23 @@ PARA DESCARGAR LA LIBRERIA QUE NECESITA EL PROYECTO SIN TENER QUE MANDAR TODOS L
 
 npm install
 
+INSTALAMOS BOOTSTRAP 
+
+npm i --save bootstrap@5.3.8
+
+CARGAMOS EL CSS (Cambiar el directorio principal)
+    <link rel="stylesheet" href="/e14-bootstrap/node_modules/bootstrap/dist/css/bootstrap.min.css"/>
+
+<!--ESTO SE CARGA ANTES DEL CIERRE DEL BODY <body> -->
+
+CARGAMOS JAVASCRIPT DE BOOTSTRAP (Cambiar el directorio principal)
+    <script src="/e14-bootstrap/node_modules/bootstrap/dist/umd/popper.min.js"></script>
+    <script src="/e14-bootstrap/node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+
+CARGAMOS LOS DOS ANTERIORES EN UNO
+
+<script src="/e14-bootstrap/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+<!--CERRAMOS EL BODY </body> >
+
 
