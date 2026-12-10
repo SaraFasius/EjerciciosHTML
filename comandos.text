@@ -41,3 +41,12 @@ En imagenes de contenido siempre poner la class="img-fluid"
 class="rounded" -> para hacer que la imagen tenga los bordes redondeados
 class="text-start" -> alinea el texto a la izquierda
 class="text-end" -> alinea el texto a la derecha
+
+
+
+navbar
+card formulario + boton
+card lista de productos 
+card tabla
+pie
+
