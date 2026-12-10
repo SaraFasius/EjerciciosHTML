@@ -9,8 +9,66 @@
       rel="stylesheet"
       href="/e14-bootstrap/node_modules/bootstrap/dist/css/bootstrap.min.css"
     />
+    <style>
+      body {
+        padding-top: 5rem;
+      }
+    </style>
   </head>
+
   <body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Logo</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end bg" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="/e14-bootstrap/"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/e14-bootstrap/features.html"
+                >Features</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/e14-bootstrap/pricing.html">Pricing</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown link
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
     <div class="container">
       <h1>Bootstrap</h1>
       <p>
@@ -31,8 +89,13 @@
       <div class="row">
         <!--Puedo definir el ancho concreto que ocupan las columnas-->
         <div class="col-12 col-md-4 col-xl">
-          <h4>Columna 1</h4>
-          <p>
+          <h4 class="mb-5">Columna 1</h4>
+          <img
+            src="https://dummyimage.com/640x480/000/fff"
+            alt=""
+            class="img-fluid"
+          />
+          <p class="p-3 text-end">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam,
             quod. Lorem ipsum dolor sit amet consectetur adipisicing elit.
             Quisquam, quod.
@@ -40,7 +103,12 @@
         </div>
         <div class="col-12 col-md-4 col-xl">
           <h4>Columna 2</h4>
-          <p>
+          <img
+            src="https://dummyimage.com/640x480/000/fff"
+            alt=""
+            class="img-fluid my-3"
+          />
+          <p class="p-md-3 text-start">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam,
             quod. Lorem ipsum dolor sit amet consectetur adipisicing elit.
             Quisquam, quod.
@@ -48,6 +116,11 @@
         </div>
         <div class="col-12 col-md-4 col-xl">
           <h4>Columna 3</h4>
+          <img
+            src="https://dummyimage.com/640x480/000/fff"
+            alt=""
+            class="img-fluid"
+          />
           <p>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam,
             quod. Lorem ipsum dolor sit amet consectetur adipisicing elit.
@@ -82,8 +155,126 @@
       </div>
     </div>
 
+    <!--TABLA CON BOOTSTRAP-->
+    <div class="container">
+      <h2>Tabla con Bootstrap</h2>
+      <table class="table table-sm table-striped">
+        <thead>
+          <tr class="table-dark">
+            <th scope="col">#</th>
+            <th scope="col">First</th>
+            <th scope="col">Last</th>
+            <th scope="col">Handle</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1</th>
+            <td>Mark</td>
+            <td>Otto</td>
+            <td>@mdo</td>
+          </tr>
+          <tr>
+            <th scope="row">2</th>
+            <td>Jacob</td>
+            <td>Thornton</td>
+            <td>@fat</td>
+          </tr>
+          <tr>
+            <th scope="row">3</th>
+            <td>John</td>
+            <td>Doe</td>
+            <td>@social</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!--CARD-->
+      <section>
+        <div class="card">
+          <div class="card-body">
+            <h2 class="card-title">Ejemplo del formulario</h2>
+            <!--FORMULARIO-->
+            <form method="get" action="index.html">
+              <div class="row">
+                <div class="col-md mb-3">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input
+                    name="nombre"
+                    type="text"
+                    class="form-control"
+                    id="nombre"
+                    placeholder="Ej. Juan Pérez"
+                  />
+                </div>
+                <div class="col-md mb-3">
+                  <label for="email" class="form-label">Email address</label>
+                  <input
+                    name="email"
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="name@example.com"
+                  />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Example textarea</label>
+                <textarea
+                  name="mensaje"
+                  class="form-control"
+                  id="mensaje"
+                  rows="3"
+                ></textarea>
+              </div>
+              <div class="mb-3">
+                <label for="selectCiudades" class="form-label"
+                  >Ciudades de España</label
+                >
+                <select
+                  id="selectCiudades"
+                  class="form-select"
+                  aria-label="Ciudades de España"
+                >
+                  <option selected>- Elija una ciudad -</option>
+                  <option value="zgz">Zaragoza</option>
+                  <option value="mad">Madrid</option>
+                  <option value="bcn">Barcelona</option>
+                </select>
+              </div>
+              <div class="form-check">
+                <input
+                  name="privacidad"
+                  class="form-check-input"
+                  type="checkbox"
+                  value=""
+                  id="privacidad"
+                />
+                <label class="form-check-label" for="privacidad">
+                  Estoy de acuerdo con la
+                  <a href="privacidad.html" target="_blank"
+                    >política de privacidad</a
+                  >
+                </label>
+              </div>
+              <div class="mb-3 text-end">
+                <button type="reset" class="btn btn-outline-secondary btn-sm">
+                  Borrar
+                </button>
+                <button type="submit" class="btn btn-primary btn-sm">
+                  Enviar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
     <!--Cargamos JavaScript-->
     <script src="/e14-bootstrap/node_modules/bootstrap/dist/umd/popper.min.js"></script>
     <script src="/e14-bootstrap/node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <!--<script src="/e14-bootstrap/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>-->
   </body>
 </html>

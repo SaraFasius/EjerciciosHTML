@@ -24,6 +24,20 @@ CARGAMOS LOS DOS ANTERIORES EN UNO
 
 <script src="/e14-bootstrap/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 
-<!--CERRAMOS EL BODY </body> >
+<!--CERRAMOS EL BODY </body> -->
 
+<!--BREAKPOINT-->
 
+Breakpoint	        Prefijo	        Ancho de pantalla
+Extra pequeño	    (ninguno)	        < 576px movil
+Pequeño	               sm	            ≥ 576px movil girado
+Mediano	               md	            ≥ 768px tablet vertical
+Grande	               lg	            ≥ 992px tablet horizontal o pc pequeño
+Extra grande	       xl	            ≥ 1200px 
+Extra extra grande	   xxl	            ≥ 1400px 
+
+En imagenes de contenido siempre poner la class="img-fluid"
+
+class="rounded" -> para hacer que la imagen tenga los bordes redondeados
+class="text-start" -> alinea el texto a la izquierda
+class="text-end" -> alinea el texto a la derecha
